@@ -1,0 +1,25 @@
+{
+  "hf_cache": "cache/huggingface",
+  "data_dir": "data",
+  "output_dir": "output",
+  "logs_dir": "logs",
+  "retrieval_dir": "output/retrieval_result",
+  "models": {
+    "llama3_8b_instruct": "cache/huggingface/Meta-Llama-3-8B-Instruct_hf",
+    "llama3_70b_instruct": "cache/huggingface/llama-3-70B-Instruct",
+    "llama2_7b_chat": "cache/huggingface/llama2-7b-chat-hf",
+    "fingpt_forecaster": "cache/huggingface/fingpt-forecaster_dow30",
+    "bge_large_zh": "cache/huggingface/bge-large-zh-v1.5",
+    "bert_uncased": "cache/huggingface/bert-uncased",
+    "uae_large_v1": "cache/huggingface/UAE-Large-V1",
+    "qwen3_8b": "cache/huggingface/Qwen3-8B",
+    "qwen3_32b": "cache/huggingface/Qwen3-32B",
+    "fino1_14b": "cache/huggingface/Fin-o1-14B"
+  },
+  "vllm": {
+    "host": "0.0.0.0",
+    "port": 8000,
+    "base_url": "http://127.0.0.1:8000/v1",
+    "served_model_name": "meta-llama-3-8b-instruct"
+  }
+}

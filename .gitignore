@@ -1,0 +1,112 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# --- Project runtime (see config/paths.json) ---
+cache/
+data/
+output/
+logs/
+
+# Large artifacts
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.h5
+*.parquet
+
+# Experiment outputs (keep structure, ignore bulk results)
+output/**/*
+!output/**/.gitkeep
+logs/**/*
+!logs/**/.gitkeep
+data/**/*
+!data/**/.gitkeep
+cache/**/*
+!cache/**/.gitkeep
+
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# --- IDE / editor ---
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# --- OS ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb
+
+# --- Testing / coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# --- Logs & temp ---
+*.log
+*.tmp
+*.temp
+*.bak
+*.ndjson
+/tmp/
+
+# --- vLLM / CUDA debug ---
+*.nsys-rep
+*.sqlite
